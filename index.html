@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ko" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>BROS 촬영 스튜디오</title>
+    <meta name="robots" content="noindex, nofollow, noarchive" />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="format-detection" content="telephone=no" />
+    <meta name="theme-color" content="#0a0a0c" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+    <meta name="apple-mobile-web-app-title" content="BROS 촬영" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" href="./icons/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./icons/icon-180.png" />
+    <script>
+      // Runs before first paint so a light-mode phone never flashes black.
+      // Blocked storage is reported by the app itself, in the top bar.
+      try {
+        if (localStorage.getItem("bros-studio:v1:theme") === '"light"') {
+          document.documentElement.dataset.theme = "light";
+          document.querySelector('meta[name="theme-color"]').content = "#f5f5f7";
+        }
+      } catch (error) {
+        console.warn("[studio] saved theme is not readable", error);
+      }
+    </script>
+    <script type="module" crossorigin src="/shoot-261231-k9p4/assets/index-D_b1a7hQ.js"></script>
+    <link rel="stylesheet" crossorigin href="/shoot-261231-k9p4/assets/index-kv_LJtrC.css">
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>자바스크립트를 켜야 열려요</noscript>
+  </body>
+</html>
